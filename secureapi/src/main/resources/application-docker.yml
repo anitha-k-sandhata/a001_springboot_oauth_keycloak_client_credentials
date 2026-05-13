@@ -1,0 +1,15 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: secureapi
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwk-set-uri: http://host.docker.internal:8080/realms/a001-demo-realm/protocol/openid-connect/certs
+#          issuer-uri: http://localhost:9090/realms/a001-demo-realm
+#          jwk-set-uri: http://keycloak:8080/realms/a001-demo-realm/protocol/openid-connect/certs
+logging:
+  level:
+    org.springframework.security: TRACE

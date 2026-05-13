@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: secureapi
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://keycloak-service:8080/realms/a001-demo-realm
